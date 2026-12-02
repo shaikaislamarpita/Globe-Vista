@@ -1,0 +1,588 @@
+
+/* =====================================
+   1. GENERAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #17243a;
+}
+
+
+/* =====================================
+   2. NAVBAR
+===================================== */
+
+.navbar {
+    background: #10213b;
+    color: white;
+    padding: 22px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #dce8f7;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #62b0ff;
+}
+
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.hero {
+    background: linear-gradient(135deg, #10213b, #194b83);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.tagline {
+    color: #75baff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    color: #d4e2f3;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   4. SEARCH BOX
+===================================== */
+
+.search-box {
+    background: white;
+    max-width: 620px;
+    margin: 35px auto 15px;
+    padding: 8px;
+
+    display: flex;
+    gap: 10px;
+
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+.search-box button {
+    background: #287be6;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #145ab7;
+}
+
+.search-hint {
+    color: #b8cee8;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   5. MAIN COUNTRY SECTION
+===================================== */
+
+.main-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 75px 25px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.small-title {
+    color: #287be6;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #17243a;
+    margin-bottom: 12px;
+}
+
+.section-heading p:last-child {
+    color: #7b879a;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   6. COUNTRY GRID
+===================================== */
+
+.country-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 350px));
+
+    justify-content: center;
+    gap: 30px;
+}
+
+
+/* =====================================
+   7. COUNTRY CARD
+===================================== */
+
+.country-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+
+    border: 1px solid #e5eaf2;
+
+    box-shadow: 0 8px 25px rgba(20, 40, 70, 0.07);
+
+    transition: 0.3s;
+}
+
+.country-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 15px 35px rgba(20, 40, 70, 0.13);
+}
+
+
+/* =====================================
+   8. COUNTRY FLAG
+===================================== */
+
+.country-card img {
+    width: 100%;
+    height: 155px;
+
+    object-fit: contain;
+    padding: 20px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #eaf2fc,
+        #f5f8fd
+    );
+
+    display: block;
+}
+
+
+/* =====================================
+   9. COUNTRY INFORMATION
+===================================== */
+
+.country-info {
+    padding: 22px;
+}
+
+.country-info h3 {
+    font-size: 23px;
+    color: #142b49;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.official-name {
+    color: #8492a6;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    min-height: 30px;
+}
+
+
+/* Information Rows */
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 13px 0;
+
+    border-bottom: 1px solid #edf1f6;
+
+    font-size: 13px;
+}
+
+.info span:first-child {
+    color: #78869a;
+}
+
+.info span:last-child {
+    color: #1d3452;
+    font-weight: 600;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+
+/* =====================================
+   10. WEATHER BUTTON
+===================================== */
+
+.weather-btn {
+    width: 100%;
+    margin-top: 22px;
+    padding: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #287be6,
+        #1657b7
+    );
+
+    color: white;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.weather-btn:hover {
+    background: linear-gradient(
+        135deg,
+        #1657b7,
+        #103f8c
+    );
+
+    transform: scale(1.02);
+}
+
+.weather-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+    transform: none;
+}
+
+
+/* =====================================
+   11. WEATHER INFORMATION
+===================================== */
+
+.weather-box {
+    background: linear-gradient(
+        145deg,
+        #e8f3ff,
+        #f3f8ff
+    );
+
+    border: 1px solid #d6e8ff;
+    border-radius: 13px;
+
+    padding: 20px;
+    margin-top: 20px;
+
+    animation: showWeather 0.4s ease;
+}
+
+.weather-box h4 {
+    color: #175cb5;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.temperature {
+    font-size: 42px;
+    font-weight: bold;
+    color: #173b69;
+    margin-bottom: 5px;
+}
+
+.condition {
+    color: #62758e;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+
+/* Weather Animation */
+
+@keyframes showWeather {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =====================================
+   12. MESSAGE AND ERROR
+===================================== */
+
+#message {
+    text-align: center;
+    margin-bottom: 25px;
+
+    color: #287be6;
+    font-size: 14px;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.error {
+    color: #dc3545 !important;
+}
+
+
+/* =====================================
+   13. ABOUT SECTION
+===================================== */
+
+.about {
+    background: white;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 30px;
+    color: #17243a;
+    margin-bottom: 18px;
+}
+
+.about p:last-child {
+    max-width: 650px;
+    margin: auto;
+
+    color: #7b879a;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+
+/* =====================================
+   14. FOOTER
+===================================== */
+
+.footer {
+    background: #10213b;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.footer h2 {
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #bdcce0;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+
+/* Footer Links */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 22px;
+}
+
+.footer-links a {
+    color: #75baff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 30px !important;
+    font-size: 12px !important;
+}
+
+
+/* =====================================
+   15. MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+    /* Navbar */
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 22px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding: 70px 18px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-text {
+        font-size: 14px;
+    }
+
+
+    /* Search */
+
+    .search-box {
+        flex-direction: column;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .search-box input {
+        padding: 16px;
+        background: white;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+
+    /* Main Section */
+
+    .main-section {
+        padding: 55px 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+
+    /* Country Cards */
+
+    .country-grid {
+        grid-template-columns: minmax(0, 350px);
+        justify-content: center;
+    }
+
+    .country-card {
+        width: 100%;
+    }
+
+
+    /* Footer */
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+}
+
+
+/* =====================================
+   16. SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .country-info {
+        padding: 17px;
+    }
+
+    .info {
+        font-size: 12px;
+    }
+
+    .temperature {
+        font-size: 36px;
+    }
+
+}

@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GlobeVista | Explore the World</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <h2 class="logo">🌍 GlobeVista</h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#about">About</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <p class="tagline">YOUR WORLD, YOUR DISCOVERY</p>
+
+        <h1>Explore the World<br>One Country at a Time.</h1>
+
+        <p class="hero-text">
+            Discover countries, explore their culture and
+            check the weather around the world.
+        </p>
+
+        <!-- Search Box -->
+        <div class="search-box" id="explore">
+
+            <input
+                type="text"
+                id="searchBox"
+                placeholder="Search a country... e.g. Bangladesh"
+            >
+
+            <button onclick="connect()">Search Country</button>
+
+        </div>
+
+        <p class="search-hint">
+            Try: Bangladesh, Japan, India, Canada, Australia
+        </p>
+
+    </section>
+
+
+    <!-- Country Information -->
+    <section class="main-section">
+
+        <div class="section-heading">
+
+            <p class="small-title">DISCOVER THE WORLD</p>
+
+            <h2>Explore Countries</h2>
+
+            <p>Find important information about countries around the world.</p>
+
+        </div>
+
+
+        <!-- Message -->
+        <p id="message"></p>
+
+
+        <!-- Country Cards -->
+        <div id="displayArea" class="country-grid">
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <p class="small-title">ABOUT US</p>
+
+        <h2>Discover More About Our World</h2>
+
+        <p>
+            GlobeVista is a country exploration website that helps
+            you discover country information and current weather
+            conditions using public APIs.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h2>🌍 GlobeVista</h2>
+
+        <p>Explore Countries. Discover the World.</p>
+
+        <div class="footer-links">
+            <a href="https://restcountries.com/">REST Countries API</a>
+            <a href="https://open-meteo.com/">Open-Meteo API</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 GlobeVista. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
